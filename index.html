@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Green Valley Resort, Wayanad — Five-star eco-luxury sanctuary with Street-View style 360° virtual tour, suites, spa, dining, and stay reservations." />
+  <title>Green Valley Resort — Wayanad | Five-Star 360° Sanctuary</title>
+
+  <!-- Slim Modern Sans-Serif Typography (Apple / Google inspired) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&family=Manrope:wght@200;300;400;500&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <!-- ======================================================================
+       1. FLOATING GLASS NAVIGATION
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <a href="#home" class="brand" aria-label="Green Valley Resort Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+        </span>
+        <span>Green Valley Resort</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="is-active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#virtual-experience">360° Tour</a></li>
+          <li><a href="#suites">Suites</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a href="#enquiry" class="nav-cta">Reserve Stay</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="mobile-nav">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <ul class="mobile-nav__list">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reception">Reception</a></li>
+      <li><a href="#virtual-experience">360° Tour</a></li>
+      <li><a href="#suites">Suites</a></li>
+      <li><a href="#facilities">Facilities</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#enquiry">Reserve Stay</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- ====================================================================
+         2. FULL-SCREEN HERO WITH 3-IMAGE AUTO SLIDESHOW
+         ==================================================================== -->
+    <section class="hero" id="home">
+      <div class="hero__media" aria-hidden="true">
+        <img src="assets/images/hero-resort.jpg"
+          data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/hero_resort_1797247827302.jpg"
+          alt="Green Valley Resort teak pavilion beside reflection pool in Wayanad"
+          class="hero__img is-active" width="1920" height="1080" fetchpriority="high" />
+        <img src="assets/images/gallery-pool.jpg"
+          data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_pool_1797247893273.jpg"
+          alt="Infinity pool overlooking misty Western Ghats forest hills"
+          class="hero__img" width="1920" height="1080" />
+        <img src="assets/images/gallery-evening.jpg"
+          data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_evening_1797247901904.jpg"
+          alt="Twilight lantern courtyard and reflecting pools at Green Valley Resort"
+          class="hero__img" width="1920" height="1080" />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero__content reveal">
+          <p class="hero__eyebrow">Wayanad · Western Ghats · Five-Star Sanctuary</p>
+          <h1 class="hero__title">Experience Nature, Beautifully.</h1>
+          <p class="hero__subtitle">
+            Discover a serene five-star retreat tucked inside 14 acres of misty rainforest, coffee estates, and private timber villas.
+          </p>
+          <div class="hero__actions">
+            <a href="#virtual-experience" class="btn-glass-light">
+              <span>Start 360° Walkthrough</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <ellipse cx="12" cy="12" rx="4" ry="9" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+              </svg>
+            </a>
+            <a href="#suites" class="btn-glass-hero-outline">Explore Suites</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Hero Slide Indicators -->
+      <div class="hero__dots" role="tablist" aria-label="Hero photography slides">
+        <button type="button" class="hero__dot is-active" data-hero-slide="0" aria-label="Slide 1: Main Pavilion" aria-selected="true"></button>
+        <button type="button" class="hero__dot" data-hero-slide="1" aria-label="Slide 2: Infinity Pool" aria-selected="false"></button>
+        <button type="button" class="hero__dot" data-hero-slide="2" aria-label="Slide 3: Twilight Courtyard" aria-selected="false"></button>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+        <span class="scroll-hint__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ====================================================================
+         3. ABOUT SECTION (RESORT STORY & PHILOSOPHY)
+         ==================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="eyebrow">01 · About The Sanctuary</p>
+            <h2 class="section-heading">Quiet Luxury Rooted in Wayanad.</h2>
+            <p class="section-lead">
+              Perched at 1,100 metres in the misty Western Ghats, Green Valley Resort pairs timeless Kerala craftsmanship—hand-carved Malabar teak, terracotta roof tiles, and local laterite stone—with effortless five-star hospitality.
+            </p>
+            <p class="about-body">
+              Before you even pack your bags, walk through our rooms, spa baths, open-air reception hall, and forest-facing pool deck with our Street-View style 360° virtual walkthrough.
+            </p>
+
+            <div class="about-stats">
+              <div>
+                <span class="about-stat__val">14</span>
+                <span class="about-stat__lbl">Acres of Spice &amp; Forest</span>
+              </div>
+              <div>
+                <span class="about-stat__val">18</span>
+                <span class="about-stat__lbl">Private Timber Villas</span>
+              </div>
+              <div>
+                <span class="about-stat__val">360°</span>
+                <span class="about-stat__lbl">Interactive Walkthrough</span>
+              </div>
+            </div>
+          </div>
+
+          <figure class="about-media reveal">
+            <img src="assets/images/gallery-veranda.jpg"
+              data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_veranda_1797247904139.jpg"
+              alt="Private timber veranda overlooking misty Wayanad valley" width="900" height="675" loading="lazy" />
+            <figcaption class="glass-caption glass-caption--compact">
+              <p class="glass-caption__title">1,100m Misty Forest Elevation</p>
+              <p class="glass-caption__meta">Private verandas · Organic estate living</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. RECEPTION SHOWCASE
+         ==================================================================== -->
+    <section class="section section--glass-ambient" id="reception">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">02 · Arrival &amp; Reception</p>
+          <h2 class="section-heading">A Quiet Welcome in Natural Light.</h2>
+          <p class="section-lead">
+            Open timber architecture, tactile stone surfaces, and calm forest framing greet guests the moment they arrive.
+          </p>
+        </div>
+
+        <div class="reception-layout">
+          <figure class="reception-hero-frame reveal">
+            <img src="assets/images/reception-main.jpg"
+              data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/reception_main_1797247834412.jpg"
+              alt="Open-air Wayanad resort reception pavilion with teak desk and stone arches" width="1600"
+              height="1000" loading="lazy" />
+            <figcaption class="glass-caption">
+              <div>
+                <p class="glass-caption__title">Main Reception Pavilion</p>
+                <p class="glass-caption__meta">Open-air timber &amp; laterite stone hall · Wayanad</p>
+              </div>
+              <a href="#virtual-experience" class="btn-glass-outline" data-tour-scene="hall">Step Into 360° Hall →</a>
+            </figcaption>
+          </figure>
+
+          <div class="reception-pair">
+            <figure class="reception-sub-frame reveal">
+              <img src="assets/images/reception-lounge.jpg"
+                data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/reception_lounge_1797247829960.jpg"
+                alt="Resort arrival lounge with teak and woven cane armchairs" width="1000" height="750"
+                loading="lazy" />
+              <figcaption class="glass-caption glass-caption--compact">
+                <p class="glass-caption__title">Arrival Lounge</p>
+                <p class="glass-caption__meta">Handcrafted teak &amp; linen sunlit seating</p>
+              </figcaption>
+            </figure>
+
+            <figure class="reception-sub-frame reveal">
+              <img src="assets/images/reception-courtyard.jpg"
+                data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/reception_courtyard_1797247834424.jpg"
+                alt="Granite stone pathway and tropical fern courtyard garden at Wayanad resort" width="1000"
+                height="750" loading="lazy" />
+              <figcaption class="glass-caption glass-caption--compact">
+                <p class="glass-caption__title">Garden Courtyard</p>
+                <p class="glass-caption__meta">Granite walkways, ferns &amp; stone water bowl</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. PRO-LEVEL STREET-VIEW STYLE 360° VIRTUAL TOUR
+         ==================================================================== -->
+    <section class="section section--stone" id="virtual-experience">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <p class="eyebrow">03 · 360° Virtual Walkthrough</p>
+          <h2 class="section-heading">Walk Through Every Space.</h2>
+          <p class="section-lead">
+            Drag to look around in 360°, or click the floating directional arrows inside the view to step smoothly from room to room.
+          </p>
+        </div>
+
+        <div class="tour-shell reveal" id="virtual-tour-shell" tabindex="0" aria-label="360 degree virtual walkthrough">
+          <!-- Top Glass Status & Controls -->
+          <div class="tour-topbar">
+            <div class="tour-topbar__status" role="status" aria-live="polite">
+              <span class="tour-badge-360">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <ellipse cx="12" cy="12" rx="4" ry="9" />
+                  <line x1="3" y1="12" x2="21" y2="12" />
+                </svg>
+                360° Walkthrough
+              </span>
+              <span class="tour-topbar__title" id="tour-active-label">Bedroom</span>
+              <span class="tour-topbar__counter" id="tour-counter">01 / 04</span>
+            </div>
+
+            <!-- Interactive Spatial Route Minimap -->
+            <div class="tour-route" aria-label="Connected spatial map">
+              <button type="button" class="tour-route__node is-active" data-scene="bedroom">Bedroom</button>
+              <span class="tour-route__link" aria-hidden="true">↔</span>
+              <button type="button" class="tour-route__node" data-scene="bathroom">Bathroom</button>
+              <span class="tour-route__link" aria-hidden="true">·</span>
+              <button type="button" class="tour-route__node" data-scene="hall">Hall</button>
+              <span class="tour-route__link" aria-hidden="true">↔</span>
+              <button type="button" class="tour-route__node" data-scene="pool">Pool</button>
+            </div>
+
+            <div class="tour-topbar__actions">
+              <button type="button" class="tour-nav-btn tour-nav-btn--primary" id="tour-fullscreen" aria-label="Toggle fullscreen 360° tour">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9" />
+                  <polyline points="9 21 3 21 3 15" />
+                  <line x1="21" y1="3" x2="14" y2="10" />
+                  <line x1="3" y1="21" x2="10" y2="14" />
+                </svg>
+                <span>Fullscreen</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 360° Viewport with Street-View Style Floating Arrow Navigation -->
+          <div class="tour-container" id="virtual-tour-container">
+            <iframe
+              class="tour-frame is-active"
+              data-scene="bedroom"
+              data-label="Bedroom"
+              src="https://momento360.com/e/u/679c68f94b70420eb6b01cbd58d21fbb?utm_campaign=embed&utm_source=other&utm_medium=embed&heading=-27.6&pitch=2.9&field-of-view=75&size=medium&display-plan=true"
+              title="360° Virtual Tour — Bedroom"
+              allow="fullscreen; accelerometer; gyroscope; xr-spatial-tracking"
+              allowfullscreen
+            ></iframe>
+
+            <iframe
+              class="tour-frame"
+              data-scene="bathroom"
+              data-label="Bathroom"
+              src="https://momento360.com/e/u/aea901765fba416088e54e65ffb119e3?utm_campaign=embed&utm_source=other&utm_medium=embed&heading=0&pitch=0&field-of-view=75&size=medium&display-plan=true"
+              title="360° Virtual Tour — Bathroom"
+              allow="fullscreen; accelerometer; gyroscope; xr-spatial-tracking"
+              allowfullscreen
+            ></iframe>
+
+            <iframe
+              class="tour-frame"
+              data-scene="hall"
+              data-label="Reception Hall"
+              src="https://momento360.com/e/u/64e2afb96cd24f5fa93ec76c42e65326?utm_campaign=embed&utm_source=other&utm_medium=embed&heading=0&pitch=0&field-of-view=75&size=medium&display-plan=true"
+              title="360° Virtual Tour — Reception Hall"
+              allow="fullscreen; accelerometer; gyroscope; xr-spatial-tracking"
+              allowfullscreen
+            ></iframe>
+
+            <iframe
+              class="tour-frame"
+              data-scene="pool"
+              data-label="Swimming Pool"
+              src="https://momento360.com/e/u/06e6e8bf723947bdb785bc6cdd642e80?utm_campaign=embed&utm_source=other&utm_medium=embed&heading=0&pitch=0&field-of-view=75&size=medium&display-plan=true"
+              title="360° Virtual Tour — Swimming Pool"
+              allow="fullscreen; accelerometer; gyroscope; xr-spatial-tracking"
+              allowfullscreen
+            ></iframe>
+
+            <!-- Google Street-View Style Directional Walkthrough Arrows -->
+            <div class="sv-overlay" aria-label="Street-view directional navigation">
+              <button type="button" class="sv-arrow sv-arrow--left" id="sv-left" hidden>
+                <span class="sv-arrow__chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </span>
+                <span class="sv-arrow__text" id="sv-left-label"></span>
+              </button>
+
+              <button type="button" class="sv-arrow sv-arrow--forward" id="sv-forward" hidden>
+                <span class="sv-arrow__pulse" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+                </span>
+                <span class="sv-arrow__text" id="sv-forward-label"></span>
+              </button>
+
+              <button type="button" class="sv-arrow sv-arrow--right" id="sv-right" hidden>
+                <span class="sv-arrow__text" id="sv-right-label"></span>
+                <span class="sv-arrow__chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 4-Space Visual Navigation Dock -->
+          <div class="tour-dock" role="tablist" aria-label="Navigate between 360° resort spaces">
+            <button type="button" class="tour-space-card is-active" data-scene="bedroom" role="tab" aria-selected="true">
+              <img
+                src="assets/images/tour-bedroom.jpg"
+                data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/.user_uploaded/media_1797175777278_eceda68a.jpg"
+                alt="360° Bedroom preview"
+                width="160"
+                height="90"
+              />
+              <span class="tour-space-card__meta">
+                <span class="tour-space-card__num">01 · Suite</span>
+                <span class="tour-space-card__name">Bedroom</span>
+              </span>
+            </button>
+
+            <button type="button" class="tour-space-card" data-scene="bathroom" role="tab" aria-selected="false">
+              <img
+                src="assets/images/tour-bathroom.jpg"
+                data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/.user_uploaded/media_1797175800685_1cd9382e.jpg"
+                alt="360° Bathroom preview"
+                width="160"
+                height="90"
+              />
+              <span class="tour-space-card__meta">
+                <span class="tour-space-card__num">02 · Wellness</span>
+                <span class="tour-space-card__name">Bathroom</span>
+              </span>
+            </button>
+
+            <button type="button" class="tour-space-card" data-scene="hall" role="tab" aria-selected="false">
+              <img
+                src="assets/images/tour-hall.jpg"
+                data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/.user_uploaded/media_1797175818414_9e2133ec.jpg"
+                alt="360° Reception Hall preview"
+                width="160"
+                height="90"
+              />
+              <span class="tour-space-card__meta">
+                <span class="tour-space-card__num">03 · Arrival</span>
+                <span class="tour-space-card__name">Reception Hall</span>
+              </span>
+            </button>
+
+            <button type="button" class="tour-space-card" data-scene="pool" role="tab" aria-selected="false">
+              <img
+                src="assets/images/tour-pool.jpg"
+                data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/.user_uploaded/media_1797175735118_e2f6555c.jpg"
+                alt="360° Swimming Pool preview"
+                width="160"
+                height="90"
+              />
+              <span class="tour-space-card__meta">
+                <span class="tour-space-card__num">04 · Outdoors</span>
+                <span class="tour-space-card__name">Swimming Pool</span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. SUITES & ACCOMMODATION
+         ==================================================================== -->
+    <section class="section section--glass-ambient" id="suites">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">04 · Suites &amp; Villas</p>
+          <h2 class="section-heading">Crafted for Unhurried Rest.</h2>
+          <p class="section-lead">
+            Private sanctuaries designed with Malabar teak, organic cotton linens, and floor-to-ceiling forest views.
+          </p>
+        </div>
+
+        <div class="suites-grid">
+          <article class="suite-card reveal">
+            <div class="suite-card__media">
+              <img src="assets/images/gallery-bedroom.jpg"
+                data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_bedroom_1797247892268.jpg"
+                alt="Forest View Suite with teak king bed and garden glazing" width="900" height="675" loading="lazy" />
+              <span class="suite-card__badge">52 sq m · King Suite</span>
+            </div>
+            <div class="suite-card__body">
+              <div class="suite-card__head">
+                <h3 class="suite-card__title">Forest View Suite</h3>
+                <span class="suite-card__rate">₹16,500 <small>/ night</small></span>
+              </div>
+              <p class="suite-card__desc">
+                Warm terracotta floors, pitched clay-tile ceilings, and sliding timber doors opening directly onto private greenery.
+              </p>
+              <div class="suite-card__actions">
+                <a href="#virtual-experience" class="btn-glass-outline" data-tour-scene="bedroom">Explore 360°</a>
+                <a href="#enquiry" class="btn-solid-sm" data-select-suite="Forest View Suite">Reserve</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="suite-card reveal">
+            <div class="suite-card__media">
+              <img src="assets/images/gallery-veranda.jpg"
+                data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_veranda_1797247904139.jpg"
+                alt="Canopy Veranda Villa overlooking misty Wayanad valley" width="900" height="675" loading="lazy" />
+              <span class="suite-card__badge">68 sq m · Private Deck</span>
+            </div>
+            <div class="suite-card__body">
+              <div class="suite-card__head">
+                <h3 class="suite-card__title">Canopy Veranda Villa</h3>
+                <span class="suite-card__rate">₹22,000 <small>/ night</small></span>
+              </div>
+              <p class="suite-card__desc">
+                Elevated timber veranda overlooking the morning mist, complete with woven cane lounge seating and spa rain shower.
+              </p>
+              <div class="suite-card__actions">
+                <a href="#virtual-experience" class="btn-glass-outline" data-tour-scene="bathroom">View Spa 360°</a>
+                <a href="#enquiry" class="btn-solid-sm" data-select-suite="Canopy Veranda Villa">Reserve</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="suite-card reveal">
+            <div class="suite-card__media">
+              <img src="assets/images/gallery-pool.jpg"
+                data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_pool_1797247893273.jpg"
+                alt="Estate Pool Residence near infinity pool and coconut palms" width="900" height="675" loading="lazy" />
+              <span class="suite-card__badge">94 sq m · Up to 4 Guests</span>
+            </div>
+            <div class="suite-card__body">
+              <div class="suite-card__head">
+                <h3 class="suite-card__title">Estate Pool Residence</h3>
+                <span class="suite-card__rate">₹29,500 <small>/ night</small></span>
+              </div>
+              <p class="suite-card__desc">
+                Expansive two-zone residence steps away from the infinity pool deck, tailored for families and unhurried retreats.
+              </p>
+              <div class="suite-card__actions">
+                <a href="#virtual-experience" class="btn-glass-outline" data-tour-scene="pool">Poolside 360°</a>
+                <a href="#enquiry" class="btn-solid-sm" data-select-suite="Estate Pool Residence">Reserve</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. FIVE-STAR FACILITIES & AMENITIES
+         ==================================================================== -->
+    <section class="section section--stone" id="facilities">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <p class="eyebrow">05 · Facilities &amp; Wellness</p>
+          <h2 class="section-heading">Five-Star Amenities, Naturally Integrated.</h2>
+          <p class="section-lead">
+            Every detail of your stay is designed for quiet comfort, holistic wellness, and effortless connectivity.
+          </p>
+        </div>
+
+        <div class="facilities-grid">
+          <article class="facility-card reveal">
+            <div class="facility-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16c1.5 1 3 1 4.5 0s3-1 4.5 0 3 1 4.5 0 3-1 4.5 0"/><path d="M2 20c1.5 1 3 1 4.5 0s3-1 4.5 0 3 1 4.5 0 3-1 4.5 0"/><path d="M8 12V6a2 2 0 1 1 4 0"/><path d="M16 12V8"/></svg>
+            </div>
+            <h3 class="facility-card__title">Heated Infinity Pool</h3>
+            <p class="facility-card__text">Temperature-controlled forest-edge pool with teak loungers and sunset valley views.</p>
+          </article>
+
+          <article class="facility-card reveal">
+            <div class="facility-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-4 6-7.5 6-11a6 6 0 1 0-12 0c0 3.5 2 7 6 11Z"/><circle cx="12" cy="11" r="2"/></svg>
+            </div>
+            <h3 class="facility-card__title">Ayurvedic &amp; Stone Spa</h3>
+            <p class="facility-card__text">Traditional Kerala therapies, herbal steam suites, and private stone rain showers.</p>
+          </article>
+
+          <article class="facility-card reveal">
+            <div class="facility-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+            </div>
+            <h3 class="facility-card__title">Estate-to-Table Dining</h3>
+            <p class="facility-card__text">Open-air valley pavilion serving organic Malabar cuisine, estate coffee, and chef tastings.</p>
+          </article>
+
+          <article class="facility-card reveal">
+            <div class="facility-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14c2.5-1.5 4-4 4-6.5A5.5 5.5 0 0 0 15.5 2c-1.5 0-2.9.6-3.9 1.6L12 4l.4-.4"/><path d="M12 22v-9"/><path d="M7 14c-2.5-1.5-4-4-4-6.5A5.5 5.5 0 0 1 8.5 2c1.5 0 2.9.6 3.9 1.6"/><path d="M5 22h14"/></svg>
+            </div>
+            <h3 class="facility-card__title">Spice &amp; Mist Trails</h3>
+            <p class="facility-card__text">Guided morning walks across cardamom, pepper, and shade-grown coffee plantations.</p>
+          </article>
+
+          <article class="facility-card reveal">
+            <div class="facility-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="19" r="1"/></svg>
+            </div>
+            <h3 class="facility-card__title">24/7 Private Concierge</h3>
+            <p class="facility-card__text">Dedicated villa hosts, high-speed fibre Wi-Fi, and curated Wayanad excursions.</p>
+          </article>
+
+          <article class="facility-card reveal">
+            <div class="facility-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"/><circle cx="6.5" cy="16.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>
+            </div>
+            <h3 class="facility-card__title">Chauffeur &amp; EV Charging</h3>
+            <p class="facility-card__text">Private Calicut &amp; Kannur airport transfers with on-site fast EV charging bays.</p>
+          </article>
+        </div>
+
+        <!-- Experiences Visual Highlights -->
+        <div class="experiences-grid" id="experiences">
+          <article class="exp-card reveal">
+            <img src="assets/images/gallery-pool.jpg"
+              data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_pool_1797247893273.jpg"
+              alt="Infinity pool overlooking Wayanad hills" width="900" height="675" loading="lazy" />
+            <div class="exp-card__scrim" aria-hidden="true"></div>
+            <div class="exp-card__content">
+              <span class="exp-card__kicker">Outdoor Wellness</span>
+              <h3 class="exp-card__title">Infinity Forest Pool</h3>
+              <a href="#virtual-experience" class="exp-card__link" data-tour-scene="pool">Open in 360° Tour →</a>
+            </div>
+          </article>
+
+          <article class="exp-card reveal">
+            <img src="assets/images/gallery-dining.jpg"
+              data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_dining_1797247900535.jpg"
+              alt="Open-air timber dining pavilion in Wayanad" width="900" height="675" loading="lazy" />
+            <div class="exp-card__scrim" aria-hidden="true"></div>
+            <div class="exp-card__content">
+              <span class="exp-card__kicker">Estate-to-Table</span>
+              <h3 class="exp-card__title">Valley Dining Pavilion</h3>
+              <a href="#enquiry" class="exp-card__link">Reserve Dining &amp; Stay →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. GALLERY SECTION
+         ==================================================================== -->
+    <section class="section section--glass-ambient" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">06 · Gallery</p>
+          <h2 class="section-heading">Architectural Calm.</h2>
+          <p class="section-lead">
+            Spaces shaped by teak, natural stone, and the misty hillsides of Wayanad. Click any frame to inspect.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <button type="button" class="gallery-card reveal" data-index="0" aria-label="Open Infinity Pool View">
+            <img src="assets/images/gallery-pool.jpg"
+              data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_pool_1797247893273.jpg"
+              alt="Infinity swimming pool overlooking misty Wayanad forest hills" width="900" height="675"
+              loading="lazy" />
+            <span class="gallery-card__overlay">
+              <span class="gallery-card__title">Infinity Pool</span>
+              <span class="gallery-card__sub">Wayanad Hills</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-index="1" aria-label="Open Suite Bedroom">
+            <img src="assets/images/gallery-bedroom.jpg"
+              data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_bedroom_1797247892268.jpg"
+              alt="Minimalist luxury teak bedroom with sliding garden doors" width="900" height="675" loading="lazy" />
+            <span class="gallery-card__overlay">
+              <span class="gallery-card__title">Suite Bedroom</span>
+              <span class="gallery-card__sub">Teak &amp; Linen</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-index="2" aria-label="Open Spa Bathroom">
+            <img src="assets/images/gallery-bathroom.jpg"
+              data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_bathroom_1797247894505.jpg"
+              alt="Warm travertine spa bathroom with walk-in rain shower" width="900" height="675" loading="lazy" />
+            <span class="gallery-card__overlay">
+              <span class="gallery-card__title">Spa Bathroom</span>
+              <span class="gallery-card__sub">Rain Shower</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-index="3" aria-label="Open Valley Dining Pavilion">
+            <img src="assets/images/gallery-dining.jpg"
+              data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_dining_1797247900535.jpg"
+              alt="Open-air resort dining pavilion overlooking misty forest valley" width="900" height="675"
+              loading="lazy" />
+            <span class="gallery-card__overlay">
+              <span class="gallery-card__title">Valley Dining</span>
+              <span class="gallery-card__sub">Open-Air Pavilion</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-index="4" aria-label="Open Forest Veranda">
+            <img src="assets/images/gallery-veranda.jpg"
+              data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_veranda_1797247904139.jpg"
+              alt="Private timber veranda deck with cane chairs overlooking hills" width="900" height="675"
+              loading="lazy" />
+            <span class="gallery-card__overlay">
+              <span class="gallery-card__title">Forest Veranda</span>
+              <span class="gallery-card__sub">Morning Mist</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-index="5" aria-label="Open Evening Courtyard">
+            <img src="assets/images/gallery-evening.jpg"
+              data-fallback="../../../../.gemini/antigravity/brain/3f4a5886-69b5-4bc7-8a29-eba8632a0daa/gallery_evening_1797247901904.jpg"
+              alt="Resort courtyard and reflecting pools at twilight" width="900" height="675" loading="lazy" />
+            <span class="gallery-card__overlay">
+              <span class="gallery-card__title">Evening Courtyard</span>
+              <span class="gallery-card__sub">Twilight Calm</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         9. STAY ENQUIRY / RESERVATION DESK
+         ==================================================================== -->
+    <section class="section section--stone" id="enquiry">
+      <div class="container">
+        <div class="enquiry-wrap">
+          <div class="reveal">
+            <p class="eyebrow">07 · Reservations</p>
+            <h2 class="section-heading">Plan Your Stay in Wayanad.</h2>
+            <p class="section-lead">
+              Select your preferred suite and travel dates to prepare an instant stay enquiry for our concierge team.
+            </p>
+
+            <div class="enquiry-highlights">
+              <div class="enquiry-highlight-item">
+                <span class="enquiry-highlight-num">24/7</span>
+                <span class="enquiry-highlight-text">Private Concierge &amp; Transfers</span>
+              </div>
+              <div class="enquiry-highlight-item">
+                <span class="enquiry-highlight-num">360°</span>
+                <span class="enquiry-highlight-text">Preview Every Space Pre-Arrival</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="enquiry-card reveal">
+            <form id="enquiry-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="suite-select">Preferred Suite *</label>
+                  <select class="form-input" id="suite-select" name="suite" required>
+                    <option value="Forest View Suite">Forest View Suite — ₹16,500 / night</option>
+                    <option value="Canopy Veranda Villa">Canopy Veranda Villa — ₹22,000 / night</option>
+                    <option value="Estate Pool Residence">Estate Pool Residence — ₹29,500 / night</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="check-in">Check-in *</label>
+                  <input class="form-input" type="date" id="check-in" name="checkIn" required />
+                  <span class="form-error" id="error-check-in"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="check-out">Check-out *</label>
+                  <input class="form-input" type="date" id="check-out" name="checkOut" required />
+                  <span class="form-error" id="error-check-out"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="guest-name">Full Name *</label>
+                  <input class="form-input" type="text" id="guest-name" name="name" placeholder="Ananya Menon" required autocomplete="name" />
+                  <span class="form-error" id="error-name"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="guest-count">Guests *</label>
+                  <select class="form-input" id="guest-count" name="guests" required>
+                    <option value="2 Guests">2 Guests</option>
+                    <option value="1 Guest">1 Guest</option>
+                    <option value="3 Guests">3 Guests</option>
+                    <option value="4 Guests">4 Guests (Family)</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="guest-email">Email *</label>
+                  <input class="form-input" type="email" id="guest-email" name="email" placeholder="ananya@example.com" required autocomplete="email" />
+                  <span class="form-error" id="error-email"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="guest-phone">Phone / WhatsApp *</label>
+                  <input class="form-input" type="tel" id="guest-phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel" />
+                  <span class="form-error" id="error-phone"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="guest-notes">Special Requests</label>
+                  <textarea class="form-input" id="guest-notes" name="notes" rows="2" placeholder="Airport transfer, celebration setup, or dietary notes..."></textarea>
+                </div>
+              </div>
+
+              <div class="stay-summary" id="stay-summary">Select dates to preview stay duration.</div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn-solid">Prepare Email Enquiry</button>
+                <button type="button" class="btn-glass-outline" id="btn-whatsapp">Send via WhatsApp</button>
+              </div>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       10. FOOTER / CONTACT
+       ====================================================================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-brand">Green Valley Resort</h2>
+          <p class="footer-location">Wayanad, Kerala, India</p>
+          <p class="footer-note">Five-Star Eco-Luxury Sanctuary &amp; Interactive 360° Virtual Showcase.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#reception">Reception</a></li>
+            <li><a href="#virtual-experience">360° Tour</a></li>
+            <li><a href="#suites">Suites</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Concierge</h3>
+          <ul class="footer-list">
+            <li>reservations@greenvalleywayanad.example</li>
+            <li>+91 4936 000 000</li>
+            <li>Kalpetta Hill Estate Road</li>
+            <li>Wayanad, Kerala 673121</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="current-year"></span> Green Valley Resort · Wayanad</span>
+        <span>Designed to be experienced</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal Gallery Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery viewer" aria-hidden="true">
+    <button type="button" class="lightbox__btn lightbox__close" id="lightbox-close" aria-label="Close lightbox">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+        stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+    <button type="button" class="lightbox__btn lightbox__prev" id="lightbox-prev" aria-label="Previous image">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+        stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6" />
+      </svg>
+    </button>
+    <div class="lightbox__stage">
+      <img src="" alt="" class="lightbox__img" id="lightbox-img" />
+      <div class="lightbox__meta">
+        <span id="lightbox-caption"></span>
+        <span id="lightbox-counter"></span>
+      </div>
+    </div>
+    <button type="button" class="lightbox__btn lightbox__next" id="lightbox-next" aria-label="Next image">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+        stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6" />
+      </svg>
+    </button>
+  </div>
+</body>
+
+</html>
